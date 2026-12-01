@@ -1,0 +1,39 @@
+[System]
+Name='SC_fuzzy_Fin'
+Type='mamdani'
+Version=2.0
+NumInputs=1
+NumOutputs=1
+NumRules=5
+AndMethod='min'
+OrMethod='max'
+ImpMethod='min'
+AggMethod='max'
+DefuzzMethod='centroid'
+
+[Input1]
+Name='q1'
+Range=[-1 1]
+NumMFs=5
+MF1='Negative Large':'trimf',[-1.07014 -1 -0.6]
+MF2='Negative Small':'trimf',[-0.716845878136201 -0.410991636798088 -0.081242532855436]
+MF3='Zero':'trimf',[-0.121863799283154 0 0.126642771804062]
+MF4='Positive Small':'trimf',[0.0884109916367981 0.43010752688172 0.716845878136201]
+MF5='Positive Large':'trimf',[0.6 1 1.888]
+
+[Output1]
+Name='T1'
+Range=[-0.1 0.1]
+NumMFs=5
+MF1='Negative Large':'trimf',[-0.103961584633854 -0.100360144057623 -0.0595438175270108]
+MF2='Negative Small':'trimf',[-0.0787515006002401 -0.0403361344537815 -0.0091236494597839]
+MF3='Positive small':'trimf',[0.00960384153661467 0.0434573829531813 0.0785114045618247]
+MF4='Zero':'trimf',[-0.0160864345738295 -0.000469879518072289 0.0153661464585834]
+MF5='Positive Large':'trimf',[0.0590636254501801 0.0998799519807923 0.109483793517407]
+
+[Rules]
+1, 1 (1) : 1
+2, 2 (1) : 1
+3, 4 (1) : 1
+4, 3 (1) : 1
+5, 5 (1) : 1
